@@ -11,7 +11,13 @@ FIWDIL LLC, dba Cryptid Softworks makes no claim of ownership for any part of th
 
 ## Play against the computer
 
-Choose **Offline vs CPU**, select a map, fire teams per side and weapons, then click **Start match**. Each player controls four soldiers; CPU fire teams fill the other places. The map list includes 153 map/mission combinations.
+Choose **Offline vs CPU**, select a map, fire teams per side and weapons, then click **Start match**. Each player controls four soldiers; CPU fire teams fill the other places. The map list includes 162 map and mission combinations.
+
+### Historical missions
+
+The **Map** menu keeps the original 153 choices and adds nine Chain-HQ variants. Look for **(Chain-HQ 2006)** on CNTRATK M2, FRONT, fmft, both hldlne missions, both nartsrn missions and wik. A separate **wik (Chain-HQ 2011)** uses the later terrain update. The years identify the archived editions. For multiplayer, use the same mission pack on every computer.
+
+The added files live in `game/models/oin/ChainHQ`. They preserve the map and scenario pairings in the [2006 setup](https://web.archive.org/web/20060206083848/http://chain-hq.com/download.php) and [2011 map update](https://web.archive.org/web/20121210030546/http://www.chain-hq.com:80/download.php). The variants use the restoration's existing equipment and scoring rules.
 
 ## Play with friends
 
@@ -32,7 +38,7 @@ The most useful contributions would be:
 - **Scoring and promotion rules**: kill/injury points, mission rewards, point distribution through commanders, rank thresholds, penalties after death or retreat, and any persistent player/regiment progression rules. Rank names and some client fields survive, but the complete formulas do not.
 - **Command and weapon-assignment rules**: commander selection and succession, rank restrictions, subordinate visibility, special-weapon stockpiles by player count or mission, and who could assign equipment to whom.
 - **Combat and movement details**: original accuracy, weapon timing and ammunition rules; stress and injury behavior; wall edges, windows, corner-peeking, grenade trajectories and visibility calculations.
-- **Missing graphics**: the original `icor`, `qcor` and `wh09` image entries and their matching graphics archives/model definitions. The maps `hse`, `nagrsch`, `pst` and `rts` currently need substitutions. Original smoke-specific artwork and animation definitions would also help.
+- **Missing graphics**: the original composite image definitions for `icor`, `qcor` and `wh09`. Individual bitmap frames survive in the installed archives. The maps `hse`, `nagrsch`, `pst` and `rts` currently need substitutions. Original smoke-specific artwork and animation definitions would also help.
 - **Complete maps and scenarios**: original mission configurations, spawn points, objectives, timing, ammunition and weapon-cache quantities, plus any missing map variants.
 - **Original manuals and recordings**: help files, training manuals, screenshots or videos showing the command controls, assignment screens, debriefing, chat and lobby. Full installations from different periods would help distinguish original behavior from later community changes.
 
